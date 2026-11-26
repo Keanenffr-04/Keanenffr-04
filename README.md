@@ -157,7 +157,7 @@ Rather than simply managing Git repositories, it aims to provide a unified envir
 - **What I Learned:** Gained practical experience working with APIs, TypeScript, React, data handling, automated testing, CI/CD pipelines and application performance. Learned the importance of building reliable, maintainable software rather than simply adding more features.
 
 <p>
-  <a href="YOUR_PROJECT_1_GITHUB_URL">
+  <a href="[YOUR_PROJECT_1_GITHUB_URL](https://github.com/Keanenffr-04/riftyhub)">
     <img src="https://img.shields.io/badge/View_Source-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="YOUR_PROJECT_1_LIVE_URL">
