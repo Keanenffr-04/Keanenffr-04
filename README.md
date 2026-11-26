@@ -95,22 +95,66 @@ Each project represents something I've explored, learned, or challenged myself t
 
 <!-- PROJECT 01 -->
 
-### 01. Project Name
+### 01. RiftyHub
 
 <p align="center">
-  <img src="YOUR_PROJECT_1_IMAGE_URL" width="100%" alt="Project 1 preview" />
+  <img src="https://github.com/Keanenffr-04/photos-for-projects/blob/main/Screenshot%202026-11-26%20193739.png?raw=true" />
 </p>
 
 **Overview**
 
-Write a short description of what this project does, the problem it solves, and what makes it interesting.
+# 🚀 RiftyHub
 
-**Built With:** `Python` `JavaScript` `Technology`
+### Your projects. Your workflow. Your command centre.
 
-**Highlights:**
-- Key feature or functionality.
-- Interesting technical implementation.
-- Something you learned while building it.
+**RiftyHub** is a personal developer command centre designed to bring project management, Git operations, GitHub activity and development workflows together in one centralised desktop application.
+
+Built to simplify the everyday development experience, RiftyHub aims to eliminate the need to constantly switch between terminals, GitHub repositories and project folders.
+
+With a modern dark dashboard and an emphasis on simplicity, visibility and control, RiftyHub gives developers a central place to manage their projects and stay on top of their development journey.
+
+### ✨ Core Features
+
+- **Project Management** – Organise, access and manage multiple development projects from one dashboard.
+- **Git Control Centre** – Commit, push, pull, clone and synchronise repositories.
+- **Branch Management** – View, create and manage Git branches.
+- **Commit Management** – Write custom commit messages and monitor Git activity.
+- **Project Versioning** – Track project versions and manage development progress.
+- **Backup Management** – Create ZIP backups of projects.
+- **GitHub Overview** – Monitor repository information and GitHub activity.
+- **Quick Launch** – Access project folders and development tools quickly.
+- **Live Terminal Output** – See Git commands, execution results and errors in real time.
+- **Safety First** – Require user confirmation before every commit or push.
+
+### 🛠️ Technology Stack
+
+- Python
+- CustomTkinter
+- Git
+- GitHub Integration
+- PyInstaller
+
+### 🎯 Project Vision
+
+The long-term vision for RiftyHub is to evolve into a complete personal developer workspace.
+
+Rather than simply managing Git repositories, it aims to provide a unified environment for managing projects, tracking progress, organising development workflows and eventually integrating AI-assisted development tools.
+
+**One dashboard. Multiple projects. Complete control.**
+
+---
+
+*RiftyHub — Built to make development simpler, smarter and more organised.*
+
+**Built With:** `TypeScript` `React` `Vite` `Vitest` `Recharts` `GitHub REST API` `NPM` `GitHub Actions` `Netlify`
+
+### ⭐ Project Highlights
+
+- **Key Feature – Developer Command Centre:** Built a centralised GitHub dashboard featuring repository exploration, advanced analytics, activity tracking, commit history, saved profiles and CSV exports.
+
+- **Interesting Technical Implementation – GitHub API Integration:** Integrated the GitHub REST API with a React and TypeScript frontend, incorporating data visualisation, repository filtering, performance considerations and automated testing workflows.
+
+- **What I Learned:** Gained practical experience working with APIs, TypeScript, React, data handling, automated testing, CI/CD pipelines and application performance. Learned the importance of building reliable, maintainable software rather than simply adding more features.
 
 <p>
   <a href="YOUR_PROJECT_1_GITHUB_URL">
